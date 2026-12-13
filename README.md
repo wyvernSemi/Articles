@@ -14,6 +14,7 @@ Copying for personal or educational use is permitted, as well as linking to the 
 
 | Date      | Description                                                                                                    | # parts |
 |-----------|----------------------------------------------------------------------------------------------------------------|---------|
+| Sep 2026  | <a href="docs/osvvm_cosimulation_all.pdf">Co-simulating with OSVVM</a> (Initial publication June 2023)         | 8 parts |
 | Feb 2026  | <a href="docs/PcieVHostAltera.pdf">A Case Study of a Logic Simulation Using pcieVHost and Third Party PCIe IP  | 2 parts |
 | Dec 2025  | <a href="docs/SumlockAnita.pdf">The World's First Electronic Calculators, a Personal and Computing History     | 1 part  |
 | Oct 2025  | <a href="docs/WireguardCoSim.pdf">The Wireguard FPGA Advanced Co-simulation Environment</a>                    | 1 part  |
@@ -33,7 +34,6 @@ Copying for personal or educational use is permitted, as well as linking to the 
 | Oct 2023  | <a href="docs/soc_modelling.pdf">Modelling SoC Systems with C++</a>                                            | 2 parts |
 | Sep 2023  | <a href="docs/fir.pdf">Finite Impulse Response Filters</a>                                                     | 2 parts |
 | Aug 2023  | <a href="docs/rv32_freertos.pdf">Introduction to Real-Time Operating Systems</a>                               | 4 parts |
-| Jun 2023  | <a href="docs/osvvm_cosimulation_all.pdf">Co-simulating with OSVVM</a> (Updated September 2026)                | 8 parts |
 | Oct 2022  | <a href="docs/cpu_logic_design.pdf">Processor Design</a>                                                       | 4 parts |
 | Sep 2022  | <a href="docs/bus_protocols.pdf">SoC Bus and Interconnect Protocols</a>                                        | 2 parts |
 | Sep 2022  | <a href="docs/ecc.pdf">Introduction to Error Detection and Correction</a>                                      | 2 parts |
